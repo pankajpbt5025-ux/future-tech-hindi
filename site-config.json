@@ -9,9 +9,41 @@
     "sha256_fingerprint": ""
   },
   "platforms": [
-    {"name": "YouTube", "url": "https://www.youtube.com/@YOUR_CHANNEL", "android_package": "", "sha1_fingerprint": "", "sha256_fingerprint": ""},
-    {"name": "Instagram", "url": "https://www.instagram.com/YOUR_INSTAGRAM/", "android_package": "", "sha1_fingerprint": "", "sha256_fingerprint": ""},
-    {"name": "Facebook", "url": "https://www.facebook.com/YOUR_PAGE", "android_package": "", "sha1_fingerprint": "", "sha256_fingerprint": ""}
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@futuretechhindi-official",
+      "android_package": "",
+      "sha1_fingerprint": "",
+      "sha256_fingerprint": ""
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/futuretechhindi.official/",
+      "android_package": "",
+      "sha1_fingerprint": "",
+      "sha256_fingerprint": ""
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/share/1GecQq2UeG/",
+      "android_package": "",
+      "sha1_fingerprint": "",
+      "sha256_fingerprint": ""
+    },
+    {
+      "name": "Threads",
+      "url": "https://www.threads.com/@futuretechhindi.official",
+      "android_package": "",
+      "sha1_fingerprint": "",
+      "sha256_fingerprint": ""
+    },
+    {
+      "name": "GoLiveGram",
+      "url": "https://share.golivegram.com/profile/futuer_tech_hindi_official",
+      "android_package": "",
+      "sha1_fingerprint": "",
+      "sha256_fingerprint": ""
+    }
   ],
   "_add_more": "नया प्लेटफ़ॉर्म जोड़ने के लिए साइट को .../#edit पर खोलें, + दबाएँ और बना हुआ कोड यहाँ platforms में पेस्ट करें।"
 }
