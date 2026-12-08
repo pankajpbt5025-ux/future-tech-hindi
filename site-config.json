@@ -1,0 +1,17 @@
+{
+  "_note": "SHA fingerprint आपके अपने Android ऐप की signing key से बनती है, YouTube/Instagram/Facebook इसे जारी नहीं करते। असली वैल्यू न हो तो खाली छोड़ें।",
+  "domain": "https://YOUR-DOMAIN.com",
+  "app": {
+    "name": "Future Tech हिंदी",
+    "logo": "logo-512.png",
+    "android_package": "com.YOURNAME.futuretechhindi",
+    "sha1_fingerprint": "",
+    "sha256_fingerprint": ""
+  },
+  "platforms": [
+    {"name": "YouTube", "url": "https://www.youtube.com/@YOUR_CHANNEL", "android_package": "", "sha1_fingerprint": "", "sha256_fingerprint": ""},
+    {"name": "Instagram", "url": "https://www.instagram.com/YOUR_INSTAGRAM/", "android_package": "", "sha1_fingerprint": "", "sha256_fingerprint": ""},
+    {"name": "Facebook", "url": "https://www.facebook.com/YOUR_PAGE", "android_package": "", "sha1_fingerprint": "", "sha256_fingerprint": ""}
+  ],
+  "_add_more": "नया प्लेटफ़ॉर्म जोड़ने के लिए साइट को .../#edit पर खोलें, + दबाएँ और बना हुआ कोड यहाँ platforms में पेस्ट करें।"
+}
